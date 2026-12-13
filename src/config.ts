@@ -25,23 +25,23 @@ export const siteConfig = {
   ],
   projects: [
     {
-      {
-        name: "Paper Band",
-        date: "Dec 2026",
-        description:
-          "A browser-based interactive musical instrument system that transforms hand-drawn drums, piano keys, and guitar strings into playable instruments. Combines computer vision for instrument recognition and fingertip tracking with microphone-based onset detection and real-time sound synthesis using WebChucK.",
-        link: "https://ccrma.stanford.edu/~joeun/220a/fp/index.html",
-        website: "https://ccrma.stanford.edu/~joeun/220a/fp/index.html",
-        demo: "https://www.youtube.com/watch?v=tHQgREgv1ms",
-        skills: [
-          "JavaScript",
-          "WebChucK",
-          "OpenCV.js",
-          "MediaPipe",
-          "Audio DSP",
-        ],
-        image: "/images/20.png",
-      },
+      name: "Paper Band",
+      date: "Dec 2026",
+      description:
+        "A browser-based interactive musical instrument system that transforms hand-drawn drums, piano keys, and guitar strings into playable instruments. Combines computer vision for instrument recognition and fingertip tracking with microphone-based onset detection and real-time sound synthesis using WebChucK.",
+      link: "https://ccrma.stanford.edu/~joeun/220a/fp/index.html",
+      website: "https://ccrma.stanford.edu/~joeun/220a/fp/index.html",
+      demo: "https://www.youtube.com/watch?v=tHQgREgv1ms",
+      skills: [
+        "JavaScript",
+        "WebChucK",
+        "OpenCV.js",
+        "MediaPipe",
+        "Audio DSP",
+      ],
+      image: "/images/20.png",
+    },
+    {
       name: "Shoot Loop",
       date: "Nov 2026",
       description:
